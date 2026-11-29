@@ -1,0 +1,1131 @@
+{
+  "generator": "wally-codewiki",
+  "language": "zh-CN",
+  "workspaceMode": "single-repo",
+  "generatedAt": "2026-11-29T06:40:30Z",
+  "commitHash": "83d3649d1464063024bd9b324032e9230951e106",
+  "branch": "chore/wally-init-20261129-c85150",
+  "mode": "full",
+  "pageCount": 30,
+  "skippedHumanPages": [],
+  "driftWarnings": [],
+  "externalPages": {
+    "note": "wally-init SOP pages share .wally/docs; linked from INDEX, not counted in pageOrder",
+    "paths": [
+      "apis/index.md",
+      "apis/_template.md",
+      "sqls/README.md",
+      "unittest/unittest.md",
+      "integration_test/integration_test.md",
+      "devops/env.md",
+      "devops/test-env-deploy.md"
+    ]
+  },
+  "pageOrder": [
+    "INDEX.md",
+    "overview/system-architecture.md",
+    "overview/business-architecture.md",
+    "overview/callchain-panorama.md",
+    "overview/glossary.md",
+    "architecture/index.md",
+    "architecture/module-dep-matrix.md",
+    "architecture/mnist-cnn-engine.md",
+    "architecture/data-processing-pipeline.md",
+    "architecture/tensorflow-basic-scripts.md",
+    "architecture/model-visualization-lab.md",
+    "integrations/index.md",
+    "integrations/topology-and-mapping.md",
+    "integrations/downstream/mnist-data-source.md",
+    "integrations/downstream/cbooo-cn.md",
+    "business/index.md",
+    "business/wf-mnist-train-predict.md",
+    "business/wf-detection-dataset-build.md",
+    "business/wf-boxoffice-analysis.md",
+    "business/domain-models/index.md",
+    "business/domain-models/voc-xml-annotation.md",
+    "business/domain-models/mnist-idx-and-ckpt.md",
+    "contracts/api-reference.md",
+    "contracts/error-codes.md",
+    "contracts/configuration.md",
+    "operations/dev-and-test.md",
+    "operations/deployment-and-runtime.md",
+    "operations/runbook-and-observability.md",
+    "operations/pitfalls-and-adr.md",
+    "operations/boundary.md"
+  ],
+  "fileToDocs": {
+    "README.md": [
+      "operations/boundary.md"
+    ],
+    "Tutorial/AutoEncoder/auto-encoder.py": [
+      "architecture/index.md",
+      "architecture/model-visualization-lab.md",
+      "architecture/module-dep-matrix.md",
+      "business/index.md",
+      "contracts/api-reference.md",
+      "contracts/configuration.md",
+      "operations/dev-and-test.md",
+      "overview/business-architecture.md",
+      "overview/callchain-panorama.md",
+      "overview/glossary.md",
+      "overview/system-architecture.md"
+    ],
+    "Tutorial/CNN-visible/test.py": [
+      "architecture/index.md",
+      "architecture/model-visualization-lab.md",
+      "architecture/module-dep-matrix.md",
+      "business/index.md",
+      "contracts/api-reference.md",
+      "contracts/error-codes.md",
+      "operations/boundary.md",
+      "operations/dev-and-test.md",
+      "operations/pitfalls-and-adr.md",
+      "operations/runbook-and-observability.md",
+      "overview/business-architecture.md",
+      "overview/glossary.md",
+      "overview/system-architecture.md"
+    ],
+    "Tutorial/README.md": [
+      "operations/boundary.md"
+    ],
+    "Tutorial/introduction_0122/Demo.py": [
+      "architecture/tensorflow-basic-scripts.md",
+      "contracts/api-reference.md",
+      "contracts/configuration.md"
+    ],
+    "Tutorial/introduction_0122/input_data.py": [
+      "architecture/index.md",
+      "architecture/module-dep-matrix.md",
+      "architecture/tensorflow-basic-scripts.md",
+      "business/domain-models/index.md",
+      "business/domain-models/mnist-idx-and-ckpt.md",
+      "contracts/api-reference.md",
+      "contracts/configuration.md",
+      "contracts/error-codes.md",
+      "integrations/downstream/mnist-data-source.md",
+      "integrations/index.md",
+      "integrations/topology-and-mapping.md",
+      "operations/boundary.md",
+      "operations/deployment-and-runtime.md",
+      "operations/dev-and-test.md",
+      "operations/pitfalls-and-adr.md",
+      "overview/callchain-panorama.md",
+      "overview/glossary.md",
+      "overview/system-architecture.md"
+    ],
+    "Tutorial/introduction_0122/introduction.py": [
+      "architecture/tensorflow-basic-scripts.md",
+      "contracts/api-reference.md"
+    ],
+    "Tutorial/introduction_0122/mnist_demo.py": [
+      "architecture/module-dep-matrix.md",
+      "architecture/tensorflow-basic-scripts.md",
+      "contracts/api-reference.md",
+      "integrations/topology-and-mapping.md"
+    ],
+    "Tutorial/introduction_0122/mnist_intro.py": [
+      "architecture/index.md",
+      "architecture/module-dep-matrix.md",
+      "architecture/tensorflow-basic-scripts.md",
+      "business/index.md",
+      "contracts/api-reference.md",
+      "contracts/configuration.md",
+      "operations/pitfalls-and-adr.md",
+      "operations/runbook-and-observability.md",
+      "overview/business-architecture.md"
+    ],
+    "Tutorial/introduction_0122/read_imgname.py": [
+      "architecture/tensorflow-basic-scripts.md",
+      "contracts/api-reference.md",
+      "operations/pitfalls-and-adr.md"
+    ],
+    "Tutorial/introduction_0122/save_model.py": [
+      "architecture/tensorflow-basic-scripts.md",
+      "business/domain-models/mnist-idx-and-ckpt.md",
+      "business/wf-mnist-train-predict.md",
+      "contracts/api-reference.md",
+      "operations/deployment-and-runtime.md",
+      "overview/business-architecture.md"
+    ],
+    "Tutorial/introduction_0122/time.py": [
+      "architecture/tensorflow-basic-scripts.md",
+      "contracts/api-reference.md"
+    ],
+    "Tutorial/the_way_to_tensorflow/chapter_2_basicRule.py": [
+      "architecture/tensorflow-basic-scripts.md",
+      "contracts/api-reference.md"
+    ],
+    "Tutorial/the_way_to_tensorflow/chapter_3_download.py": [
+      "architecture/tensorflow-basic-scripts.md",
+      "contracts/api-reference.md"
+    ],
+    "Tutorial/the_way_to_tensorflow/chapter_5_mnist_deep_train.py": [
+      "architecture/tensorflow-basic-scripts.md",
+      "contracts/api-reference.md",
+      "contracts/configuration.md",
+      "operations/dev-and-test.md",
+      "operations/pitfalls-and-adr.md"
+    ],
+    "Tutorial/the_way_to_tensorflow/chapter_6_save_load_model.py": [
+      "architecture/tensorflow-basic-scripts.md",
+      "contracts/api-reference.md",
+      "operations/pitfalls-and-adr.md"
+    ],
+    "Tutorial/the_way_to_tensorflow/moviespider.csv": [
+      "business/domain-models/index.md",
+      "business/wf-boxoffice-analysis.md",
+      "integrations/downstream/cbooo-cn.md"
+    ],
+    "Tutorial/the_way_to_tensorflow/pachong.py": [
+      "architecture/index.md",
+      "architecture/module-dep-matrix.md",
+      "business/domain-models/index.md",
+      "business/index.md",
+      "business/wf-boxoffice-analysis.md",
+      "contracts/api-reference.md",
+      "contracts/configuration.md",
+      "contracts/error-codes.md",
+      "integrations/downstream/cbooo-cn.md",
+      "integrations/index.md",
+      "integrations/topology-and-mapping.md",
+      "operations/boundary.md",
+      "operations/deployment-and-runtime.md",
+      "operations/dev-and-test.md",
+      "operations/pitfalls-and-adr.md",
+      "operations/runbook-and-observability.md",
+      "overview/business-architecture.md",
+      "overview/callchain-panorama.md",
+      "overview/glossary.md",
+      "overview/system-architecture.md"
+    ],
+    "Tutorial/the_way_to_tensorflow/pyqt.py": [
+      "architecture/tensorflow-basic-scripts.md",
+      "contracts/api-reference.md"
+    ],
+    "data_process/bishe-shixian/table2_1.py": [
+      "architecture/data-processing-pipeline.md",
+      "contracts/api-reference.md"
+    ],
+    "data_process/bishe-shixian/tu2_13.py": [
+      "architecture/data-processing-pipeline.md",
+      "contracts/api-reference.md"
+    ],
+    "data_process/bishe-shixian/tu2_7.py": [
+      "architecture/data-processing-pipeline.md",
+      "contracts/api-reference.md",
+      "contracts/configuration.md"
+    ],
+    "data_process/create_xml.py": [
+      "architecture/data-processing-pipeline.md",
+      "architecture/index.md",
+      "architecture/module-dep-matrix.md",
+      "business/domain-models/index.md",
+      "business/domain-models/voc-xml-annotation.md",
+      "business/index.md",
+      "business/wf-detection-dataset-build.md",
+      "contracts/api-reference.md",
+      "integrations/index.md",
+      "integrations/topology-and-mapping.md",
+      "overview/callchain-panorama.md",
+      "overview/glossary.md",
+      "overview/system-architecture.md"
+    ],
+    "data_process/cut_video.py": [
+      "architecture/data-processing-pipeline.md",
+      "contracts/api-reference.md",
+      "operations/pitfalls-and-adr.md"
+    ],
+    "data_process/demo3.py": [
+      "architecture/data-processing-pipeline.md",
+      "contracts/api-reference.md",
+      "contracts/configuration.md",
+      "contracts/error-codes.md",
+      "operations/pitfalls-and-adr.md"
+    ],
+    "data_process/generate_label.py": [
+      "architecture/data-processing-pipeline.md",
+      "architecture/index.md",
+      "architecture/module-dep-matrix.md",
+      "business/domain-models/voc-xml-annotation.md",
+      "business/index.md",
+      "business/wf-detection-dataset-build.md",
+      "contracts/api-reference.md",
+      "contracts/configuration.md",
+      "contracts/error-codes.md",
+      "integrations/index.md",
+      "integrations/topology-and-mapping.md",
+      "operations/deployment-and-runtime.md",
+      "operations/dev-and-test.md",
+      "operations/pitfalls-and-adr.md",
+      "operations/runbook-and-observability.md",
+      "overview/business-architecture.md",
+      "overview/callchain-panorama.md",
+      "overview/system-architecture.md"
+    ],
+    "data_process/input_label.py": [
+      "architecture/data-processing-pipeline.md",
+      "contracts/api-reference.md",
+      "operations/pitfalls-and-adr.md"
+    ],
+    "data_process/label_once_image.py": [
+      "architecture/data-processing-pipeline.md",
+      "contracts/api-reference.md"
+    ],
+    "data_process/late_work/generate_trainval.py": [
+      "architecture/data-processing-pipeline.md",
+      "business/index.md",
+      "business/wf-detection-dataset-build.md",
+      "contracts/api-reference.md",
+      "contracts/configuration.md",
+      "operations/pitfalls-and-adr.md",
+      "operations/runbook-and-observability.md",
+      "overview/business-architecture.md",
+      "overview/callchain-panorama.md",
+      "overview/glossary.md",
+      "overview/system-architecture.md"
+    ],
+    "data_process/late_work/isLack.py": [
+      "architecture/data-processing-pipeline.md",
+      "business/wf-detection-dataset-build.md",
+      "contracts/api-reference.md",
+      "contracts/configuration.md",
+      "operations/pitfalls-and-adr.md",
+      "operations/runbook-and-observability.md",
+      "overview/business-architecture.md"
+    ],
+    "data_process/pre_work/RenameFile.py": [
+      "architecture/data-processing-pipeline.md",
+      "business/wf-detection-dataset-build.md",
+      "contracts/api-reference.md"
+    ],
+    "data_process/pre_work/extract_key_frame.py": [
+      "architecture/data-processing-pipeline.md",
+      "architecture/index.md",
+      "business/index.md",
+      "business/wf-detection-dataset-build.md",
+      "contracts/api-reference.md",
+      "contracts/configuration.md",
+      "contracts/error-codes.md",
+      "integrations/index.md",
+      "integrations/topology-and-mapping.md",
+      "operations/deployment-and-runtime.md",
+      "operations/runbook-and-observability.md",
+      "overview/business-architecture.md",
+      "overview/callchain-panorama.md",
+      "overview/glossary.md",
+      "overview/system-architecture.md"
+    ],
+    "data_process/pre_work/select_key_image.py": [
+      "architecture/data-processing-pipeline.md",
+      "business/wf-detection-dataset-build.md",
+      "contracts/api-reference.md",
+      "contracts/configuration.md",
+      "operations/deployment-and-runtime.md"
+    ],
+    "data_process/readme.md": [
+      "architecture/data-processing-pipeline.md",
+      "operations/boundary.md"
+    ],
+    "data_process/resize_image.py": [
+      "architecture/data-processing-pipeline.md",
+      "business/wf-detection-dataset-build.md",
+      "contracts/api-reference.md",
+      "contracts/configuration.md",
+      "operations/pitfalls-and-adr.md"
+    ],
+    "data_process/test-001.py": [
+      "architecture/data-processing-pipeline.md",
+      "contracts/api-reference.md",
+      "operations/pitfalls-and-adr.md"
+    ],
+    "data_process/xml/000001.xml": [
+      "business/domain-models/index.md",
+      "business/domain-models/voc-xml-annotation.md"
+    ],
+    "markdown/README.md": [
+      "operations/boundary.md"
+    ],
+    "mnist_learning/README.md": [
+      "architecture/mnist-cnn-engine.md",
+      "business/domain-models/mnist-idx-and-ckpt.md",
+      "operations/boundary.md"
+    ],
+    "mnist_learning/mnist_data_read.py": [
+      "architecture/mnist-cnn-engine.md",
+      "business/domain-models/index.md",
+      "business/domain-models/mnist-idx-and-ckpt.md",
+      "business/wf-mnist-train-predict.md",
+      "contracts/api-reference.md",
+      "contracts/configuration.md",
+      "integrations/index.md",
+      "integrations/topology-and-mapping.md",
+      "operations/pitfalls-and-adr.md"
+    ],
+    "mnist_learning/mnist_predict.py": [
+      "architecture/mnist-cnn-engine.md",
+      "architecture/module-dep-matrix.md",
+      "business/index.md",
+      "business/wf-mnist-train-predict.md",
+      "contracts/api-reference.md",
+      "contracts/configuration.md",
+      "contracts/error-codes.md",
+      "integrations/topology-and-mapping.md",
+      "operations/pitfalls-and-adr.md",
+      "operations/runbook-and-observability.md",
+      "overview/business-architecture.md",
+      "overview/callchain-panorama.md"
+    ],
+    "mnist_learning/mnist_predict_func.py": [
+      "architecture/index.md",
+      "architecture/mnist-cnn-engine.md",
+      "architecture/module-dep-matrix.md",
+      "business/domain-models/mnist-idx-and-ckpt.md",
+      "business/wf-mnist-train-predict.md",
+      "contracts/configuration.md",
+      "contracts/error-codes.md",
+      "integrations/index.md",
+      "integrations/topology-and-mapping.md",
+      "operations/deployment-and-runtime.md",
+      "operations/pitfalls-and-adr.md",
+      "overview/callchain-panorama.md",
+      "overview/glossary.md"
+    ],
+    "mnist_learning/mnist_train_model.py": [
+      "architecture/index.md",
+      "architecture/mnist-cnn-engine.md",
+      "architecture/module-dep-matrix.md",
+      "business/domain-models/index.md",
+      "business/domain-models/mnist-idx-and-ckpt.md",
+      "business/index.md",
+      "business/wf-mnist-train-predict.md",
+      "contracts/api-reference.md",
+      "contracts/configuration.md",
+      "integrations/index.md",
+      "integrations/topology-and-mapping.md",
+      "operations/boundary.md",
+      "operations/deployment-and-runtime.md",
+      "operations/dev-and-test.md",
+      "operations/runbook-and-observability.md",
+      "overview/business-architecture.md",
+      "overview/callchain-panorama.md",
+      "overview/glossary.md",
+      "overview/system-architecture.md"
+    ],
+    "mxnet-gluon-learning/Readme.md": [
+      "operations/boundary.md"
+    ]
+  },
+  "repoDeps": [],
+  "moduleTree": [
+    {
+      "page": "overview/system-architecture.md",
+      "sourcePaths": [
+        "mnist_learning/mnist_train_model.py",
+        "Tutorial/introduction_0122/input_data.py",
+        "Tutorial/the_way_to_tensorflow/pachong.py",
+        "Tutorial/AutoEncoder/auto-encoder.py",
+        "Tutorial/CNN-visible/test.py",
+        "data_process/generate_label.py",
+        "data_process/create_xml.py",
+        "data_process/pre_work/extract_key_frame.py",
+        "data_process/late_work/generate_trainval.py"
+      ],
+      "dependsOn": [
+        "architecture/index.md",
+        "integrations/index.md",
+        "overview/callchain-panorama.md"
+      ],
+      "usedBy": [
+        "architecture/module-dep-matrix.md"
+      ]
+    },
+    {
+      "page": "overview/business-architecture.md",
+      "sourcePaths": [
+        "mnist_learning/mnist_train_model.py",
+        "mnist_learning/mnist_predict.py",
+        "Tutorial/introduction_0122/mnist_intro.py",
+        "Tutorial/AutoEncoder/auto-encoder.py",
+        "Tutorial/CNN-visible/test.py",
+        "Tutorial/the_way_to_tensorflow/pachong.py",
+        "data_process/generate_label.py",
+        "data_process/pre_work/extract_key_frame.py",
+        "data_process/late_work/generate_trainval.py",
+        "data_process/late_work/isLack.py",
+        "Tutorial/introduction_0122/save_model.py"
+      ],
+      "dependsOn": [
+        "business/index.md",
+        "overview/glossary.md"
+      ],
+      "usedBy": []
+    },
+    {
+      "page": "overview/callchain-panorama.md",
+      "sourcePaths": [
+        "mnist_learning/mnist_train_model.py",
+        "mnist_learning/mnist_predict.py",
+        "mnist_learning/mnist_predict_func.py",
+        "Tutorial/introduction_0122/input_data.py",
+        "Tutorial/the_way_to_tensorflow/pachong.py",
+        "data_process/generate_label.py",
+        "data_process/create_xml.py",
+        "data_process/pre_work/extract_key_frame.py",
+        "data_process/late_work/generate_trainval.py",
+        "Tutorial/AutoEncoder/auto-encoder.py"
+      ],
+      "dependsOn": [
+        "business/wf-mnist-train-predict.md",
+        "business/wf-detection-dataset-build.md",
+        "business/wf-boxoffice-analysis.md"
+      ],
+      "usedBy": [
+        "overview/system-architecture.md",
+        "contracts/api-reference.md"
+      ]
+    },
+    {
+      "page": "overview/glossary.md",
+      "sourcePaths": [
+        "mnist_learning/mnist_train_model.py",
+        "mnist_learning/mnist_predict_func.py",
+        "Tutorial/AutoEncoder/auto-encoder.py",
+        "Tutorial/CNN-visible/test.py",
+        "data_process/create_xml.py",
+        "data_process/late_work/generate_trainval.py",
+        "Tutorial/the_way_to_tensorflow/pachong.py",
+        "Tutorial/introduction_0122/input_data.py",
+        "data_process/pre_work/extract_key_frame.py"
+      ],
+      "dependsOn": [
+        "architecture/index.md",
+        "business/index.md",
+        "contracts/api-reference.md"
+      ],
+      "usedBy": [
+        "overview/business-architecture.md"
+      ]
+    },
+    {
+      "page": "architecture/index.md",
+      "sourcePaths": [
+        "mnist_learning/mnist_train_model.py",
+        "mnist_learning/mnist_predict_func.py",
+        "data_process/create_xml.py",
+        "data_process/generate_label.py",
+        "data_process/pre_work/extract_key_frame.py",
+        "Tutorial/introduction_0122/input_data.py",
+        "Tutorial/introduction_0122/mnist_intro.py",
+        "Tutorial/AutoEncoder/auto-encoder.py",
+        "Tutorial/CNN-visible/test.py",
+        "Tutorial/the_way_to_tensorflow/pachong.py"
+      ],
+      "dependsOn": [
+        "architecture/mnist-cnn-engine.md",
+        "architecture/data-processing-pipeline.md",
+        "architecture/tensorflow-basic-scripts.md",
+        "architecture/model-visualization-lab.md",
+        "architecture/module-dep-matrix.md"
+      ],
+      "usedBy": [
+        "overview/system-architecture.md",
+        "overview/glossary.md"
+      ]
+    },
+    {
+      "page": "architecture/module-dep-matrix.md",
+      "sourcePaths": [
+        "mnist_learning/mnist_predict.py",
+        "mnist_learning/mnist_predict_func.py",
+        "data_process/generate_label.py",
+        "data_process/create_xml.py",
+        "Tutorial/introduction_0122/mnist_intro.py",
+        "Tutorial/introduction_0122/input_data.py",
+        "Tutorial/introduction_0122/mnist_demo.py",
+        "Tutorial/the_way_to_tensorflow/pachong.py",
+        "mnist_learning/mnist_train_model.py",
+        "Tutorial/AutoEncoder/auto-encoder.py",
+        "Tutorial/CNN-visible/test.py"
+      ],
+      "dependsOn": [
+        "overview/system-architecture.md",
+        "operations/pitfalls-and-adr.md"
+      ],
+      "usedBy": [
+        "architecture/index.md"
+      ]
+    },
+    {
+      "page": "architecture/mnist-cnn-engine.md",
+      "sourcePaths": [
+        "mnist_learning/mnist_train_model.py",
+        "mnist_learning/mnist_predict.py",
+        "mnist_learning/mnist_predict_func.py",
+        "mnist_learning/mnist_data_read.py",
+        "mnist_learning/README.md"
+      ],
+      "dependsOn": [
+        "business/wf-mnist-train-predict.md",
+        "business/domain-models/mnist-idx-and-ckpt.md",
+        "contracts/error-codes.md"
+      ],
+      "usedBy": [
+        "architecture/index.md",
+        "operations/pitfalls-and-adr.md"
+      ]
+    },
+    {
+      "page": "architecture/data-processing-pipeline.md",
+      "sourcePaths": [
+        "data_process/create_xml.py",
+        "data_process/generate_label.py",
+        "data_process/label_once_image.py",
+        "data_process/input_label.py",
+        "data_process/demo3.py",
+        "data_process/cut_video.py",
+        "data_process/resize_image.py",
+        "data_process/test-001.py",
+        "data_process/pre_work/extract_key_frame.py",
+        "data_process/pre_work/select_key_image.py",
+        "data_process/pre_work/RenameFile.py",
+        "data_process/late_work/generate_trainval.py",
+        "data_process/late_work/isLack.py",
+        "data_process/bishe-shixian/table2_1.py",
+        "data_process/bishe-shixian/tu2_7.py",
+        "data_process/bishe-shixian/tu2_13.py",
+        "data_process/readme.md"
+      ],
+      "dependsOn": [
+        "business/wf-detection-dataset-build.md",
+        "business/domain-models/voc-xml-annotation.md",
+        "contracts/configuration.md"
+      ],
+      "usedBy": [
+        "architecture/index.md",
+        "business/wf-detection-dataset-build.md",
+        "business/domain-models/voc-xml-annotation.md"
+      ]
+    },
+    {
+      "page": "architecture/tensorflow-basic-scripts.md",
+      "sourcePaths": [
+        "Tutorial/introduction_0122/introduction.py",
+        "Tutorial/introduction_0122/Demo.py",
+        "Tutorial/introduction_0122/mnist_intro.py",
+        "Tutorial/introduction_0122/mnist_demo.py",
+        "Tutorial/introduction_0122/read_imgname.py",
+        "Tutorial/introduction_0122/input_data.py",
+        "Tutorial/introduction_0122/save_model.py",
+        "Tutorial/introduction_0122/time.py",
+        "Tutorial/the_way_to_tensorflow/chapter_2_basicRule.py",
+        "Tutorial/the_way_to_tensorflow/chapter_3_download.py",
+        "Tutorial/the_way_to_tensorflow/chapter_5_mnist_deep_train.py",
+        "Tutorial/the_way_to_tensorflow/chapter_6_save_load_model.py",
+        "Tutorial/the_way_to_tensorflow/pyqt.py"
+      ],
+      "dependsOn": [
+        "business/wf-mnist-train-predict.md",
+        "business/wf-boxoffice-analysis.md",
+        "integrations/downstream/mnist-data-source.md",
+        "operations/pitfalls-and-adr.md"
+      ],
+      "usedBy": [
+        "architecture/index.md",
+        "integrations/downstream/mnist-data-source.md"
+      ]
+    },
+    {
+      "page": "architecture/model-visualization-lab.md",
+      "sourcePaths": [
+        "Tutorial/AutoEncoder/auto-encoder.py",
+        "Tutorial/CNN-visible/test.py"
+      ],
+      "dependsOn": [
+        "contracts/error-codes.md",
+        "operations/pitfalls-and-adr.md",
+        "operations/runbook-and-observability.md"
+      ],
+      "usedBy": [
+        "architecture/index.md"
+      ]
+    },
+    {
+      "page": "integrations/index.md",
+      "sourcePaths": [
+        "mnist_learning/mnist_train_model.py",
+        "mnist_learning/mnist_predict_func.py",
+        "mnist_learning/mnist_data_read.py",
+        "Tutorial/introduction_0122/input_data.py",
+        "Tutorial/the_way_to_tensorflow/pachong.py",
+        "data_process/generate_label.py",
+        "data_process/create_xml.py",
+        "data_process/pre_work/extract_key_frame.py"
+      ],
+      "dependsOn": [
+        "integrations/topology-and-mapping.md",
+        "integrations/downstream/mnist-data-source.md",
+        "integrations/downstream/cbooo-cn.md"
+      ],
+      "usedBy": [
+        "overview/system-architecture.md",
+        "operations/boundary.md"
+      ]
+    },
+    {
+      "page": "integrations/topology-and-mapping.md",
+      "sourcePaths": [
+        "mnist_learning/mnist_train_model.py",
+        "mnist_learning/mnist_predict.py",
+        "mnist_learning/mnist_predict_func.py",
+        "mnist_learning/mnist_data_read.py",
+        "Tutorial/introduction_0122/input_data.py",
+        "Tutorial/introduction_0122/mnist_demo.py",
+        "Tutorial/the_way_to_tensorflow/pachong.py",
+        "data_process/generate_label.py",
+        "data_process/create_xml.py",
+        "data_process/pre_work/extract_key_frame.py"
+      ],
+      "dependsOn": [
+        "integrations/downstream/mnist-data-source.md",
+        "integrations/downstream/cbooo-cn.md",
+        "business/wf-mnist-train-predict.md",
+        "business/wf-boxoffice-analysis.md",
+        "business/wf-detection-dataset-build.md"
+      ],
+      "usedBy": [
+        "integrations/index.md"
+      ]
+    },
+    {
+      "page": "integrations/downstream/mnist-data-source.md",
+      "sourcePaths": [
+        "Tutorial/introduction_0122/input_data.py"
+      ],
+      "dependsOn": [
+        "architecture/tensorflow-basic-scripts.md",
+        "business/domain-models/mnist-idx-and-ckpt.md",
+        "contracts/error-codes.md"
+      ],
+      "usedBy": [
+        "architecture/tensorflow-basic-scripts.md",
+        "integrations/index.md",
+        "integrations/topology-and-mapping.md",
+        "business/wf-mnist-train-predict.md",
+        "business/domain-models/mnist-idx-and-ckpt.md"
+      ]
+    },
+    {
+      "page": "integrations/downstream/cbooo-cn.md",
+      "sourcePaths": [
+        "Tutorial/the_way_to_tensorflow/pachong.py",
+        "Tutorial/the_way_to_tensorflow/moviespider.csv"
+      ],
+      "dependsOn": [
+        "business/wf-boxoffice-analysis.md",
+        "contracts/error-codes.md",
+        "contracts/configuration.md"
+      ],
+      "usedBy": [
+        "integrations/index.md",
+        "integrations/topology-and-mapping.md",
+        "business/wf-boxoffice-analysis.md"
+      ]
+    },
+    {
+      "page": "business/index.md",
+      "sourcePaths": [
+        "mnist_learning/mnist_train_model.py",
+        "mnist_learning/mnist_predict.py",
+        "data_process/generate_label.py",
+        "data_process/create_xml.py",
+        "data_process/pre_work/extract_key_frame.py",
+        "data_process/late_work/generate_trainval.py",
+        "Tutorial/the_way_to_tensorflow/pachong.py",
+        "Tutorial/introduction_0122/mnist_intro.py",
+        "Tutorial/AutoEncoder/auto-encoder.py",
+        "Tutorial/CNN-visible/test.py"
+      ],
+      "dependsOn": [
+        "business/wf-mnist-train-predict.md",
+        "business/wf-detection-dataset-build.md",
+        "business/wf-boxoffice-analysis.md",
+        "business/domain-models/index.md"
+      ],
+      "usedBy": [
+        "overview/business-architecture.md",
+        "overview/glossary.md"
+      ]
+    },
+    {
+      "page": "business/wf-mnist-train-predict.md",
+      "sourcePaths": [
+        "mnist_learning/mnist_train_model.py",
+        "mnist_learning/mnist_predict.py",
+        "mnist_learning/mnist_predict_func.py",
+        "mnist_learning/mnist_data_read.py",
+        "Tutorial/introduction_0122/save_model.py"
+      ],
+      "dependsOn": [
+        "business/domain-models/mnist-idx-and-ckpt.md",
+        "integrations/downstream/mnist-data-source.md",
+        "contracts/error-codes.md"
+      ],
+      "usedBy": [
+        "overview/callchain-panorama.md",
+        "architecture/mnist-cnn-engine.md",
+        "architecture/tensorflow-basic-scripts.md",
+        "integrations/topology-and-mapping.md",
+        "business/index.md",
+        "business/domain-models/mnist-idx-and-ckpt.md"
+      ]
+    },
+    {
+      "page": "business/wf-detection-dataset-build.md",
+      "sourcePaths": [
+        "data_process/pre_work/extract_key_frame.py",
+        "data_process/pre_work/RenameFile.py",
+        "data_process/pre_work/select_key_image.py",
+        "data_process/generate_label.py",
+        "data_process/create_xml.py",
+        "data_process/late_work/generate_trainval.py",
+        "data_process/late_work/isLack.py",
+        "data_process/resize_image.py"
+      ],
+      "dependsOn": [
+        "business/domain-models/voc-xml-annotation.md",
+        "architecture/data-processing-pipeline.md",
+        "contracts/configuration.md"
+      ],
+      "usedBy": [
+        "overview/callchain-panorama.md",
+        "architecture/data-processing-pipeline.md",
+        "integrations/topology-and-mapping.md",
+        "business/index.md",
+        "business/domain-models/voc-xml-annotation.md"
+      ]
+    },
+    {
+      "page": "business/wf-boxoffice-analysis.md",
+      "sourcePaths": [
+        "Tutorial/the_way_to_tensorflow/pachong.py",
+        "Tutorial/the_way_to_tensorflow/moviespider.csv"
+      ],
+      "dependsOn": [
+        "integrations/downstream/cbooo-cn.md",
+        "contracts/error-codes.md",
+        "contracts/configuration.md"
+      ],
+      "usedBy": [
+        "overview/callchain-panorama.md",
+        "architecture/tensorflow-basic-scripts.md",
+        "integrations/topology-and-mapping.md",
+        "integrations/downstream/cbooo-cn.md",
+        "business/index.md"
+      ]
+    },
+    {
+      "page": "business/domain-models/index.md",
+      "sourcePaths": [
+        "data_process/create_xml.py",
+        "data_process/xml/000001.xml",
+        "mnist_learning/mnist_train_model.py",
+        "mnist_learning/mnist_data_read.py",
+        "Tutorial/introduction_0122/input_data.py",
+        "Tutorial/the_way_to_tensorflow/moviespider.csv",
+        "Tutorial/the_way_to_tensorflow/pachong.py"
+      ],
+      "dependsOn": [
+        "business/domain-models/voc-xml-annotation.md",
+        "business/domain-models/mnist-idx-and-ckpt.md"
+      ],
+      "usedBy": [
+        "business/index.md"
+      ]
+    },
+    {
+      "page": "business/domain-models/voc-xml-annotation.md",
+      "sourcePaths": [
+        "data_process/create_xml.py",
+        "data_process/generate_label.py",
+        "data_process/xml/000001.xml"
+      ],
+      "dependsOn": [
+        "business/wf-detection-dataset-build.md",
+        "architecture/data-processing-pipeline.md"
+      ],
+      "usedBy": [
+        "architecture/data-processing-pipeline.md",
+        "business/wf-detection-dataset-build.md",
+        "business/domain-models/index.md"
+      ]
+    },
+    {
+      "page": "business/domain-models/mnist-idx-and-ckpt.md",
+      "sourcePaths": [
+        "mnist_learning/mnist_train_model.py",
+        "mnist_learning/mnist_data_read.py",
+        "mnist_learning/mnist_predict_func.py",
+        "Tutorial/introduction_0122/input_data.py",
+        "Tutorial/introduction_0122/save_model.py",
+        "mnist_learning/README.md"
+      ],
+      "dependsOn": [
+        "business/wf-mnist-train-predict.md",
+        "integrations/downstream/mnist-data-source.md",
+        "contracts/error-codes.md"
+      ],
+      "usedBy": [
+        "architecture/mnist-cnn-engine.md",
+        "integrations/downstream/mnist-data-source.md",
+        "business/wf-mnist-train-predict.md",
+        "business/domain-models/index.md"
+      ]
+    },
+    {
+      "page": "contracts/api-reference.md",
+      "sourcePaths": [
+        "mnist_learning/mnist_train_model.py",
+        "mnist_learning/mnist_predict.py",
+        "mnist_learning/mnist_data_read.py",
+        "Tutorial/introduction_0122/introduction.py",
+        "Tutorial/introduction_0122/Demo.py",
+        "Tutorial/introduction_0122/mnist_intro.py",
+        "Tutorial/introduction_0122/mnist_demo.py",
+        "Tutorial/introduction_0122/read_imgname.py",
+        "Tutorial/introduction_0122/input_data.py",
+        "Tutorial/introduction_0122/save_model.py",
+        "Tutorial/introduction_0122/time.py",
+        "Tutorial/the_way_to_tensorflow/chapter_2_basicRule.py",
+        "Tutorial/the_way_to_tensorflow/chapter_3_download.py",
+        "Tutorial/the_way_to_tensorflow/chapter_5_mnist_deep_train.py",
+        "Tutorial/the_way_to_tensorflow/chapter_6_save_load_model.py",
+        "Tutorial/the_way_to_tensorflow/pachong.py",
+        "Tutorial/the_way_to_tensorflow/pyqt.py",
+        "Tutorial/AutoEncoder/auto-encoder.py",
+        "Tutorial/CNN-visible/test.py",
+        "data_process/create_xml.py",
+        "data_process/generate_label.py",
+        "data_process/label_once_image.py",
+        "data_process/input_label.py",
+        "data_process/demo3.py",
+        "data_process/cut_video.py",
+        "data_process/resize_image.py",
+        "data_process/test-001.py",
+        "data_process/pre_work/extract_key_frame.py",
+        "data_process/pre_work/select_key_image.py",
+        "data_process/pre_work/RenameFile.py",
+        "data_process/late_work/generate_trainval.py",
+        "data_process/late_work/isLack.py",
+        "data_process/bishe-shixian/table2_1.py",
+        "data_process/bishe-shixian/tu2_7.py",
+        "data_process/bishe-shixian/tu2_13.py"
+      ],
+      "dependsOn": [
+        "contracts/error-codes.md",
+        "contracts/configuration.md",
+        "overview/callchain-panorama.md"
+      ],
+      "usedBy": [
+        "overview/glossary.md"
+      ]
+    },
+    {
+      "page": "contracts/error-codes.md",
+      "sourcePaths": [
+        "Tutorial/introduction_0122/input_data.py",
+        "Tutorial/the_way_to_tensorflow/pachong.py",
+        "mnist_learning/mnist_predict.py",
+        "mnist_learning/mnist_predict_func.py",
+        "data_process/generate_label.py",
+        "data_process/pre_work/extract_key_frame.py",
+        "data_process/demo3.py",
+        "Tutorial/CNN-visible/test.py"
+      ],
+      "dependsOn": [
+        "operations/runbook-and-observability.md",
+        "operations/pitfalls-and-adr.md"
+      ],
+      "usedBy": [
+        "architecture/mnist-cnn-engine.md",
+        "architecture/model-visualization-lab.md",
+        "integrations/downstream/mnist-data-source.md",
+        "integrations/downstream/cbooo-cn.md",
+        "business/wf-mnist-train-predict.md",
+        "business/wf-boxoffice-analysis.md",
+        "business/domain-models/mnist-idx-and-ckpt.md",
+        "contracts/api-reference.md"
+      ]
+    },
+    {
+      "page": "contracts/configuration.md",
+      "sourcePaths": [
+        "mnist_learning/mnist_train_model.py",
+        "mnist_learning/mnist_predict.py",
+        "mnist_learning/mnist_predict_func.py",
+        "mnist_learning/mnist_data_read.py",
+        "Tutorial/introduction_0122/mnist_intro.py",
+        "Tutorial/introduction_0122/Demo.py",
+        "Tutorial/AutoEncoder/auto-encoder.py",
+        "Tutorial/introduction_0122/input_data.py",
+        "Tutorial/the_way_to_tensorflow/pachong.py",
+        "Tutorial/the_way_to_tensorflow/chapter_5_mnist_deep_train.py",
+        "data_process/generate_label.py",
+        "data_process/pre_work/extract_key_frame.py",
+        "data_process/late_work/generate_trainval.py",
+        "data_process/late_work/isLack.py",
+        "data_process/demo3.py",
+        "data_process/pre_work/select_key_image.py",
+        "data_process/resize_image.py",
+        "data_process/bishe-shixian/tu2_7.py"
+      ],
+      "dependsOn": [
+        "operations/deployment-and-runtime.md",
+        "operations/runbook-and-observability.md"
+      ],
+      "usedBy": [
+        "architecture/data-processing-pipeline.md",
+        "integrations/downstream/cbooo-cn.md",
+        "business/wf-detection-dataset-build.md",
+        "business/wf-boxoffice-analysis.md",
+        "contracts/api-reference.md",
+        "operations/dev-and-test.md",
+        "operations/runbook-and-observability.md"
+      ]
+    },
+    {
+      "page": "operations/dev-and-test.md",
+      "sourcePaths": [
+        "mnist_learning/mnist_train_model.py",
+        "Tutorial/introduction_0122/input_data.py",
+        "Tutorial/the_way_to_tensorflow/pachong.py",
+        "data_process/generate_label.py",
+        "Tutorial/CNN-visible/test.py",
+        "Tutorial/AutoEncoder/auto-encoder.py",
+        "Tutorial/the_way_to_tensorflow/chapter_5_mnist_deep_train.py"
+      ],
+      "dependsOn": [
+        "operations/runbook-and-observability.md",
+        "operations/pitfalls-and-adr.md",
+        "contracts/configuration.md"
+      ],
+      "usedBy": []
+    },
+    {
+      "page": "operations/deployment-and-runtime.md",
+      "sourcePaths": [
+        "mnist_learning/mnist_train_model.py",
+        "mnist_learning/mnist_predict_func.py",
+        "Tutorial/introduction_0122/save_model.py",
+        "Tutorial/the_way_to_tensorflow/pachong.py",
+        "data_process/generate_label.py",
+        "data_process/pre_work/extract_key_frame.py",
+        "data_process/pre_work/select_key_image.py",
+        "Tutorial/introduction_0122/input_data.py"
+      ],
+      "dependsOn": [
+        "operations/runbook-and-observability.md",
+        "operations/boundary.md"
+      ],
+      "usedBy": [
+        "contracts/configuration.md"
+      ]
+    },
+    {
+      "page": "operations/runbook-and-observability.md",
+      "sourcePaths": [
+        "mnist_learning/mnist_train_model.py",
+        "mnist_learning/mnist_predict.py",
+        "Tutorial/introduction_0122/mnist_intro.py",
+        "Tutorial/the_way_to_tensorflow/pachong.py",
+        "data_process/generate_label.py",
+        "data_process/late_work/generate_trainval.py",
+        "data_process/late_work/isLack.py",
+        "Tutorial/CNN-visible/test.py",
+        "data_process/pre_work/extract_key_frame.py"
+      ],
+      "dependsOn": [
+        "operations/pitfalls-and-adr.md",
+        "contracts/configuration.md"
+      ],
+      "usedBy": [
+        "architecture/model-visualization-lab.md",
+        "contracts/error-codes.md",
+        "contracts/configuration.md",
+        "operations/dev-and-test.md",
+        "operations/deployment-and-runtime.md"
+      ]
+    },
+    {
+      "page": "operations/pitfalls-and-adr.md",
+      "sourcePaths": [
+        "mnist_learning/mnist_predict.py",
+        "mnist_learning/mnist_predict_func.py",
+        "mnist_learning/mnist_data_read.py",
+        "Tutorial/the_way_to_tensorflow/chapter_5_mnist_deep_train.py",
+        "Tutorial/introduction_0122/mnist_intro.py",
+        "Tutorial/introduction_0122/input_data.py",
+        "Tutorial/introduction_0122/read_imgname.py",
+        "Tutorial/CNN-visible/test.py",
+        "data_process/resize_image.py",
+        "data_process/late_work/generate_trainval.py",
+        "data_process/late_work/isLack.py",
+        "data_process/demo3.py",
+        "data_process/input_label.py",
+        "data_process/test-001.py",
+        "data_process/cut_video.py",
+        "Tutorial/the_way_to_tensorflow/chapter_6_save_load_model.py",
+        "Tutorial/the_way_to_tensorflow/pachong.py",
+        "data_process/generate_label.py"
+      ],
+      "dependsOn": [
+        "operations/boundary.md",
+        "architecture/mnist-cnn-engine.md"
+      ],
+      "usedBy": [
+        "architecture/module-dep-matrix.md",
+        "architecture/tensorflow-basic-scripts.md",
+        "architecture/model-visualization-lab.md",
+        "contracts/error-codes.md",
+        "operations/dev-and-test.md",
+        "operations/runbook-and-observability.md",
+        "operations/boundary.md"
+      ]
+    },
+    {
+      "page": "operations/boundary.md",
+      "sourcePaths": [
+        "Tutorial/introduction_0122/input_data.py",
+        "Tutorial/the_way_to_tensorflow/pachong.py",
+        "Tutorial/CNN-visible/test.py",
+        "mnist_learning/mnist_train_model.py",
+        "mnist_learning/README.md",
+        "README.md",
+        "markdown/README.md",
+        "mxnet-gluon-learning/Readme.md",
+        "Tutorial/README.md",
+        "data_process/readme.md"
+      ],
+      "dependsOn": [
+        "operations/pitfalls-and-adr.md",
+        "integrations/index.md"
+      ],
+      "usedBy": [
+        "operations/deployment-and-runtime.md",
+        "operations/pitfalls-and-adr.md"
+      ]
+    }
+  ],
+  "verification": {
+    "passed": true,
+    "unresolvedRefs": 0,
+    "truncatedPages": 0,
+    "duplicatePairs": 0,
+    "gates": {
+      "G1_header_human_and_meta": "PASS",
+      "G2_coverage_and_contracts": "PASS",
+      "G3_closure_and_anchoring": "PASS",
+      "G4_depth_dedup_and_lang": "PASS",
+      "G5_mermaid_safety": "PASS"
+    }
+  }
+}
