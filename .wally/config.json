@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "deploy": {
+    "command": "",
+    "guide": "",
+    "verify": "",
+    "rollback": ""
+  },
+  "it": {
+    "command": "",
+    "guide": "",
+    "success_criteria": ""
+  },
+  "readiness": "pending",
+  "gaps": [
+    "No deploy command, verify, or rollback found: candidate files (README.md, README.txt, Readme.txt) contain only a one-line project description with no real entrypoint or target environment.",
+    "No IT command or success criteria found: no test entry, acceptance criteria, or verification method is documented in the candidate files."
+  ]
+}
